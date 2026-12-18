@@ -1,5 +1,5 @@
 # nexum-webs
-Webs públicas del grupo NEXUMSTORM (NEX-029, NEX-109). Una carpeta por web; Cloudflare publica cada carpeta en su dominio.
+Webs públicas del grupo NEXUMSTORM (NEX-029, NEX-109). Una carpeta por web (public/ = lo que se publica; wrangler.jsonc = configuración del Worker de Cloudflare con archivos estáticos). Cloudflare despliega cada carpeta en su dominio.
 
 | Carpeta | Dominio | Estado |
 |---|---|---|
